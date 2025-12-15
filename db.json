@@ -1,0 +1,186 @@
+{
+    "products": [
+        {
+            "id": 1,
+            "name": "Wireless Bluetooth Headphones",
+            "description": "Premium noise-cancelling wireless headphones with 30-hour battery life and superior sound quality.",
+            "price": 89.99,
+            "category": "Electronics",
+            "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500&h=500&fit=crop",
+            "stock": 45
+        },
+        {
+            "id": 2,
+            "name": "Smart Fitness Watch",
+            "description": "Track your fitness goals with this advanced smartwatch featuring heart rate monitoring and GPS.",
+            "price": 199.99,
+            "category": "Electronics",
+            "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500&h=500&fit=crop",
+            "stock": 32
+        },
+        {
+            "id": 3,
+            "name": "Organic Cotton T-Shirt",
+            "description": "Comfortable and sustainable organic cotton t-shirt available in multiple colors.",
+            "price": 24.99,
+            "category": "Clothing",
+            "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=500&h=500&fit=crop",
+            "stock": 120
+        },
+        {
+            "id": 4,
+            "name": "Leather Laptop Bag",
+            "description": "Premium genuine leather laptop bag with multiple compartments for professionals.",
+            "price": 149.99,
+            "category": "Accessories",
+            "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=500&h=500&fit=crop",
+            "stock": 28
+        },
+        {
+            "id": 5,
+            "name": "Stainless Steel Water Bottle",
+            "description": "Eco-friendly insulated water bottle that keeps drinks cold for 24 hours.",
+            "price": 29.99,
+            "category": "Accessories",
+            "image": "https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=500&h=500&fit=crop",
+            "stock": 85
+        },
+        {
+            "id": 6,
+            "name": "Yoga Mat Pro",
+            "description": "Non-slip premium yoga mat with extra cushioning for comfort during workouts.",
+            "price": 39.99,
+            "category": "Sports",
+            "image": "https://images.unsplash.com/photo-1601925260368-ae2f83cf8b7f?w=500&h=500&fit=crop",
+            "stock": 67
+        },
+        {
+            "id": 7,
+            "name": "Portable Bluetooth Speaker",
+            "description": "Waterproof portable speaker with 360-degree sound and 12-hour battery life.",
+            "price": 59.99,
+            "category": "Electronics",
+            "image": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=500&h=500&fit=crop",
+            "stock": 54
+        },
+        {
+            "id": 8,
+            "name": "Designer Sunglasses",
+            "description": "UV-protected polarized sunglasses with modern design and durable frame.",
+            "price": 129.99,
+            "category": "Accessories",
+            "image": "https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=500&h=500&fit=crop",
+            "stock": 41
+        },
+        {
+            "id": 9,
+            "name": "Running Shoes",
+            "description": "Lightweight running shoes with advanced cushioning technology for maximum comfort.",
+            "price": 119.99,
+            "category": "Sports",
+            "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500&h=500&fit=crop",
+            "stock": 73
+        },
+        {
+            "id": 10,
+            "name": "Ceramic Coffee Mug Set",
+            "description": "Set of 4 handcrafted ceramic mugs perfect for coffee, tea, or hot chocolate.",
+            "price": 34.99,
+            "category": "Home",
+            "image": "https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?w=500&h=500&fit=crop",
+            "stock": 96
+        },
+        {
+            "id": 11,
+            "name": "Wireless Gaming Mouse",
+            "description": "High-precision wireless gaming mouse with customizable RGB lighting and programmable buttons.",
+            "price": 69.99,
+            "category": "Electronics",
+            "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=500&h=500&fit=crop",
+            "stock": 38
+        },
+        {
+            "id": 12,
+            "name": "Scented Candle Collection",
+            "description": "Set of 3 premium soy wax candles with relaxing lavender, vanilla, and eucalyptus scents.",
+            "price": 44.99,
+            "category": "Home",
+            "image": "https://images.unsplash.com/photo-1602874801006-e24246b90b4b?w=500&h=500&fit=crop",
+            "stock": 112
+        }
+    ],
+    "users": [
+        {
+            "id": 1,
+            "name": "John Doe",
+            "email": "john.doe@example.com",
+            "password": "password123"
+        },
+        {
+            "id": 2,
+            "name": "Jane Smith",
+            "email": "jane.smith@example.com",
+            "password": "password456"
+        },
+        {
+            "id": 3,
+            "name": "Mike Johnson",
+            "email": "mike.johnson@example.com",
+            "password": "password789"
+        }
+    ],
+    "cart": [
+        {
+            "id": 1,
+            "userId": 1,
+            "productId": 2,
+            "quantity": 1
+        },
+        {
+            "id": 2,
+            "userId": 1,
+            "productId": 5,
+            "quantity": 2
+        }
+    ],
+    "orders": [
+        {
+            "id": 1,
+            "orderId": "ORD-2024-001",
+            "userId": 1,
+            "products": [
+                {
+                    "productId": 1,
+                    "name": "Wireless Bluetooth Headphones",
+                    "price": 89.99,
+                    "quantity": 1
+                },
+                {
+                    "productId": 3,
+                    "name": "Organic Cotton T-Shirt",
+                    "price": 24.99,
+                    "quantity": 2
+                }
+            ],
+            "totalAmount": 139.97,
+            "date": "2024-12-10T10:30:00Z",
+            "status": "delivered"
+        },
+        {
+            "id": 2,
+            "orderId": "ORD-2024-002",
+            "userId": 2,
+            "products": [
+                {
+                    "productId": 9,
+                    "name": "Running Shoes",
+                    "price": 119.99,
+                    "quantity": 1
+                }
+            ],
+            "totalAmount": 119.99,
+            "date": "2024-12-12T14:15:00Z",
+            "status": "shipped"
+        }
+    ]
+}
